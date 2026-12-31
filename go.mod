@@ -1,6 +1,6 @@
 module github.com/mackerelio-labs/mackerel-plugin-supervisord
 
-go 1.24.0
+go 1.25.0
 
 toolchain go1.25.5
 
@@ -11,5 +11,5 @@ require (
 
 require (
 	github.com/mackerelio/golib v1.2.1 // indirect
-	golang.org/x/text v0.27.0 // indirect
+	golang.org/x/text v0.39.0 // indirect
 )
